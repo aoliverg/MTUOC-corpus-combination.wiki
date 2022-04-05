@@ -77,3 +77,13 @@ En [19] indicamos el nombre del archivo de log.
 Una vez configurados todos los parámetros, podemos ejecutar el programa haciendo:
 
 ```python3 MTUOC-corpus-combination.py```
+
+## Ejemplos de uso
+
+Puedes descargar unos archivos para probar el programa de este [enlace](http://lpg.uoc.edu/XXX). Descomprime el archivo y entra en el directorio que se ha creado. Verás dos subdirectorios:
+
+* pc-pc: ejemplo de selección a partir de un corpus paralelo.
+* mc-pc: ejemplo de selección a partir de un corpus monolingüe.
+
+### pc-pc
+
