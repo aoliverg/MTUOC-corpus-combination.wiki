@@ -24,6 +24,15 @@ Y una vez clonado conviene poner todo el directorio en la raíz del sistema (pue
 
 ```sudo mv MTUOC/ /MTUOC```
 
+Una vez hecho esto hay que dar permisos de ejecución a algunos scripts:
+
+```
+sudo chmod +x /MTUOC/atools
+sudo chmod +x /MTUOC/build_binary
+sudo chmod +x /MTUOC/eflomal-align.py
+sudo chmod +x /MTUOC/fast_align
+sudo chmod +x /MTUOC/lmplz
+```
 
 
 Además, será necesario instalar algunas dependencias del programa MTUOC-corpus-combination. Para ello se puede utilizar el archivo requirements.txt de la siguiente manera:
